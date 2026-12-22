@@ -4,7 +4,7 @@ Security researcher focused on open-source vulnerability research — kernel, co
 
 #### CVE / Security Advisories
 
-- **CVE-2026-70625** (Critical) — Teable: authentication bypass via hard-coded default JWT signing secret. [GHSA-xgvx-6vqr-3r83](https://github.com/teableio/teable/security/advisories/GHSA-xgvx-6vqr-3r83)
+- **CVE-2026-70625** (High 8.1) — Teable: authentication bypass via hard-coded default JWT signing secret. [GHSA-xgvx-6vqr-3r83](https://github.com/teableio/teable/security/advisories/GHSA-xgvx-6vqr-3r83)
 
 #### Published advisories (CVE pending)
 
